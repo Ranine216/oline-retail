@@ -27,6 +27,8 @@ Power BI:Création des tableaux de bord interactifes donnéess
 La partie BI permet d'explorer les données historiques et de suivre les performances de l'activité commerciale.
 Les analyses réalisées peuvent notamment couvrir :
 Analyse des ventes : chiffre d'affaires, évolution des ventes et tendances temporelles.
+<img width="1171" height="650" alt="WhatsApp Image 2026-12-04 at 8 44 59 PM" src="https://github.com/user-attachments/assets/9ae5fa3b-6da0-46cc-a270-fca553fd1df0" />
+
 Analyse des clients : comportement d'achat, segmentation et contribution au chiffre d'affaires.
 Analyse des produits : produits les plus vendus et meilleures performances commerciales.
 <img width="810" height="453" alt="image" src="https://github.com/user-attachments/assets/3290e16c-1ff6-4fcd-8491-d4686f700347" />
