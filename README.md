@@ -29,6 +29,8 @@ Les analyses réalisées peuvent notamment couvrir :
 Analyse des ventes : chiffre d'affaires, évolution des ventes et tendances temporelles.
 Analyse des clients : comportement d'achat, segmentation et contribution au chiffre d'affaires.
 Analyse des produits : produits les plus vendus et meilleures performances commerciales.
+<img width="810" height="453" alt="image" src="https://github.com/user-attachments/assets/3290e16c-1ff6-4fcd-8491-d4686f700347" />
+
 Analyse géographique : répartition des ventes selon les pays et les marchés.
 Les tableaux de bord Power BI permettent de visualiser les indicateurs clés et d'interagir avec les données grâce aux filtres et aux visualisations.
 
